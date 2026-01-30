@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>traveltravel | Travel Query</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background: #f5f7fa;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      min-height: 100vh;
+    }
+    .card {
+      background: #ffffff;
+      padding: 30px;
+      width: 100%;
+      max-width: 420px;
+      border-radius: 12px;
+      box-shadow: 0 10px 25px rgba(0,0,0,0.1);
+    }
+    h1 {
+      text-align: center;
+      margin-bottom: 20px;
+      color: #1f2937;
+    }
+    label {
+      display: block;
+      margin-top: 12px;
+      font-weight: bold;
+      font-size: 14px;
+    }
+    input, select {
+      width: 100%;
+      padding: 10px;
+      margin-top: 6px;
+      border-radius: 6px;
+      border: 1px solid #ccc;
+      font-size: 14px;
+    }
+    button {
+      width: 100%;
+      margin-top: 20px;
+      padding: 12px;
+      background: #2563eb;
+      color: white;
+      border: none;
+      border-radius: 8px;
+      font-size: 16px;
+      cursor: pointer;
+    }
+    button:hover {
+      background: #1e40af;
+    }
+    .note {
+      margin-top: 15px;
+      font-size: 12px;
+      color: #555;
+      text-align: center;
+    }
+  </style>
+</head>
+<body>
+  <div class="card">
+    <h1>traveltravel</h1>
+
+    <!-- FORM -->
+    <!-- Replace YOUREMAIL@gmail.com with your email -->
+    <form action="https://formsubmit.co/hemchandra15@gmail.com" method="POST">
+
+      <!-- Auto reply message -->
+      <input type="hidden" name="_autoresponse" value="We have received your travel query and will revert you shortly. Thank you for contacting traveltravel.">
+
+      <!-- Disable captcha -->
+      <input type="hidden" name="_captcha" value="false">
+
+      <label>Full Name (as per Passport / ID)</label>
+      <input type="text" name="Full Name" required>
+
+      <label>Surname</label>
+      <input type="text" name="Surname" required>
+
+      <label>Sector</label>
+      <input type="text" name="Sector" placeholder="Delhi – Dubai" required>
+
+      <label>From</label>
+      <input type="text" name="From City" required>
+
+      <label>To</label>
+      <input type="text" name="To City" required>
+
+      <label>Date of Travel</label>
+      <input type="date" name="Date of Travel" required>
+
+      <label>Email ID</label>
+      <input type="email" name="Email" required>
+
+      <button type="submit">Search</button>
+    </form>
+
+    <div class="note">
+      By submitting, you agree to be contacted by traveltravel.
+    </div>
+  </div>
+</body>
+</html>
